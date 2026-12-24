@@ -1,12 +1,12 @@
 {
-    "version": "0.8.4",
+    "version": "0.8.5",
     "description": "Local HTTPS reverse proxy with custom DNS and a terminal UI",
     "homepage": "https://github.com/vandot/zlodev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vandot/zlodev/releases/download/v0.8.4/zlodev-windows-amd64.zip",
-            "hash": "7a2cad830ab6356c38cb48809e32fb1ab5165dc4649a81b3ac9667afa0e4032b"
+            "url": "https://github.com/vandot/zlodev/releases/download/v0.8.5/zlodev-windows-amd64.zip",
+            "hash": "709eb35008b6ee61c61e5e593c2543a1f69497682a3b782ee427df07deac9fce"
         }
     },
     "bin": "zlodev.exe",
